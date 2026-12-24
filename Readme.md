@@ -20,6 +20,20 @@ A fast, clean, and feature-packed desktop client for **YouTube Music**.
 
 ---
 
+## Rust Build Available
+
+There is also a Rust version of AurPlayer: **[AurPlayer-Rust](https://github.com/nubsuki/AurPlayer-Rust)**. You can use it instead if you like.
+
+- **Smaller**: the setup file and installed app are over 95% smaller.
+- **Lighter**: uses less memory and CPU ([see the comparison](https://github.com/nubsuki/AurPlayer-Rust#performance)).
+- **Rewritten**: rebuilt from this Electron app with [Tauri](https://tauri.app).
+
+[**Download the latest Rust release**](https://github.com/nubsuki/AurPlayer-Rust/releases/latest)
+
+> It is only tested on Windows for now, and some features differ from this version.
+
+---
+
 ## Features
 
 - **Modern Topbar & Navigation**: Sleek, minimalist topbar with a dedicated **Quit button** to safely exit the app regardless of tray minimization settings.
